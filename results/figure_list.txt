@@ -1,0 +1,46 @@
+Thesis figures (make_report_figures, 2026-10-18 01:38)
+
+01_tuning_convergence              GA vs PSO convergence (best J vs evaluations), 5 seeds, both drives (histories scaled to the corrected J)
+02_tuning_J_per_seed               Final J of every GA and PSO seed, with the ZN baseline
+03_zn_relay_test                   Relay (Ziegler-Nichols) test: sustained speed oscillation used for Ku, Pu
+04_rq12_step_rated                 ZN / GA / PSO x IFOC / DTC on step rated (RQ1, RQ2)
+04_rq12_load_step                  ZN / GA / PSO x IFOC / DTC on load step (RQ1, RQ2)
+04_rq12_reversal                   ZN / GA / PSO x IFOC / DTC on reversal (RQ1, RQ2)
+05_ifoc_vs_dtc_quality             IFOC vs DTC with PSO gains: torque ripple and current THD
+06_flux_sweep_Pin_vs_psi           Input power vs rotor-flux reference at three loads (flux sweep), optimum marked
+07_loss_breakdown_vs_psi           Loss components vs flux at a light-load point: iron loss falls, copper loss rises
+08_optimal_flux_map                Loss-minimising flux and saving vs rated flux over the operating range
+09_ml_vs_analytic_flux             Deployed ML flux model vs analytic loss-model LUT on the controller grid
+10_efficiency_rated_lut_ml         Drive efficiency at light load: rated flux vs analytic LUT vs ML flux (RQ3)
+11_flux_dynamic_cost               Dynamic cost of flux optimisation on the load step: ripple, ITAE, speed dip
+12_fault_study                     Fault study: detection time, torque ripple before/after, speed error (RQ4)
+13_fairness_dtc_at_5kHz            Fairness CHECK 2: DTC with bands re-calibrated to 5 kHz vs IFOC
+14_agv_mission_energy              AGV mission energy per drive, flux strategy and fault (RQ6)
+python\fig_fault_confusion.png     notebook figure (copied from python_out)
+python\fig_fault_confusion_aug.png notebook figure (copied from python_out)
+python\fig_fault_examples.png      notebook figure (copied from python_out)
+python\fig_fault_learning.png      notebook figure (copied from python_out)
+python\fig_fault_loss_curves.png   notebook figure (copied from python_out)
+python\fig_fault_loss_curves_aug.png notebook figure (copied from python_out)
+python\fig_flux_learning_curves.png notebook figure (copied from python_out)
+python\fig_flux_metrics.png        notebook figure (copied from python_out)
+python\fig_flux_optimum.png        notebook figure (copied from python_out)
+python\fig_flux_pred_vs_true.png   notebook figure (copied from python_out)
+20_sim_speed_step                  Rated speed step with 50 % load: IFOC vs DTC (PSO gains)
+21_sim_torque_ripple_zoom          Steady-state torque ripple (min-max band within each control step), 20 ms window
+22_sim_phase_current               Phase-a current in steady state and its spectrum (sampled at the control rate)
+23_sim_load_step                   Load step 25 % -> 100 % at rated speed: speed dip and torque
+24_sim_speed_reversal              Speed reversal +50 % -> -50 % rated: speed, torque, phase current
+25_sim_zn_ga_pso_step              Rated speed step with ZN, GA and PSO gains (overshoot and settling)
+31_sim_fault_IFOC_speed            IFOC, speed fault at 0.8 s (50 % speed, 50 % load)
+32_sim_fault_IFOC_current          IFOC, current fault at 0.8 s (50 % speed, 50 % load)
+33_sim_fault_IFOC_open_remedy      IFOC, open fault at 0.8 s (50 % speed, 50 % load) remedy
+34_sim_fault_IFOC_open_no_remedy   IFOC, open fault at 0.8 s (50 % speed, 50 % load) , no remedy
+35_sim_fault_DTC_speed             DTC, speed fault at 0.8 s (50 % speed, 50 % load)
+36_sim_fault_DTC_current           DTC, current fault at 0.8 s (50 % speed, 50 % load)
+37_sim_fault_DTC_open              DTC, open fault at 0.8 s (50 % speed, 50 % load)
+40_sim_flux_strategies_load_step   Load step with rated flux, analytic LUT and ML flux: flux reference, torque, speed
+51_agv_mission_IFOC_healthy        AGV mission, IFOC, healthy: path, speed, energy (rated vs analytic LUT flux)
+52_agv_mission_DTC_healthy         AGV mission, DTC, healthy: path, speed, energy (rated vs analytic LUT flux)
+53_agv_mission_IFOC_open_phase     AGV mission, IFOC, open phase: path, speed, energy (rated vs analytic LUT flux)
+54_agv_mission_DTC_open_phase      AGV mission, DTC, open phase: path, speed, energy (rated vs analytic LUT flux)
