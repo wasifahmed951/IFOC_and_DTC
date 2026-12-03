@@ -1,0 +1,49 @@
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      17-Oct-2026 23:41:56
+  DONE     3  Ziegler-Nichols           17-Oct-2026 23:41:56
+  DONE     4  GA/PSO tuning             17-Oct-2026 23:41:56
+  not yet  5  ZN/GA/PSO comparison
+  DONE     6a flux sweep IFOC           17-Oct-2026 23:41:56
+  DONE     6b flux sweep DTC            17-Oct-2026 23:41:56
+  not yet  6c efficiency compare IFOC
+  not yet  6d efficiency compare DTC
+  not yet  7  fault study
+  DONE     8  fault dataset             17-Oct-2026 23:41:57
+  DONE     9  AGV missions              17-Oct-2026 23:41:56
+-----------------------------
+
+[2] skipped (dtc_bands.mat exists)
+[3] skipped (zn_params.mat exists)
+[4] skipped (tuning_runs.mat exists)
+Saved comparison table: 18 rows x 24 metrics
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Preserving jobs with IDs: 1 because they contain crash dump files.
+You can use 'delete(myCluster.Jobs)' to remove all jobs created with profile Processes. To create 'myCluster' use 'myCluster = parcluster('Processes')'.
+Connected to parallel pool with 6 workers.
+Analyzing and transferring files to the workers ...done.
+run_batch: 12 of 12 runs done
+Wrote C:\Users\ironman\Desktop\New folder (2)\Electrical_Drive12\Electrical Drive\results\efficiency_IFOC.csv
+run_batch: 12 of 12 runs done
+Wrote C:\Users\ironman\Desktop\New folder (2)\Electrical_Drive12\Electrical Drive\results\efficiency_DTC.csv
+run_batch: 14 of 14 runs done
+Wrote C:\Users\ironman\Desktop\New folder (2)\Electrical_Drive12\Electrical Drive\results\fault_study.csv
+[8] skipped (fault_windows.mat exists)
+[9] skipped (agv_results.mat exists)
+
+ALL SECTIONS FINISHED
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      17-Oct-2026 23:41:56
+  DONE     3  Ziegler-Nichols           17-Oct-2026 23:41:56
+  DONE     4  GA/PSO tuning             17-Oct-2026 23:41:56
+  DONE     5  ZN/GA/PSO comparison      17-Oct-2026 23:44:41
+  DONE     6a flux sweep IFOC           17-Oct-2026 23:41:56
+  DONE     6b flux sweep DTC            17-Oct-2026 23:41:56
+  DONE     6c efficiency compare IFOC   17-Oct-2026 23:46:12
+  DONE     6d efficiency compare DTC    17-Oct-2026 23:46:25
+  DONE     7  fault study               17-Oct-2026 23:46:36
+  DONE     8  fault dataset             17-Oct-2026 23:41:57
+  DONE     9  AGV missions              17-Oct-2026 23:41:56
+-----------------------------
+

@@ -1,0 +1,58 @@
+
+15:30:57  ==== IFOC  flux 3  fault 0 ====
+sim took 23 s
+completed 1, time 52.8 s, 4.56 Wh, s_end 36.00 m, limp 1, stop 0, t_detect 37.680
+  phase 2 at 21.60 s
+  phase 3 at 24.60 s
+  phase 4 at 52.77 s
+  L: mean Pin 148 W, max |ia| 20.6 A, max |w| 138.0 rad/s, max|w - w_est| 413.0 rad/s
+  R: f_speed set at 37.6800 s | w_ref 154.4  w_true 153.1  w_est 181.4  ia -9.92  ia_hat -15.15  psi_ref 0.391  Te_ref -40.07
+      around it: max|ia - ia_hat| 5.23 A, max|w - w_est| 28.3 rad/s, psi_ref 0.346..0.441
+  R: mean Pin 162 W, max |ia| 24.2 A, max |w| 163.8 rad/s, max|w - w_est| 480.5 rad/s
+  6 s from reaching B: right w_true -0.4..135.3, w_est -480.5..136.8, w_used -0.4..135.3, |v| max 1.001
+
+15:31:21  ==== DTC  flux 3  fault 0 ====
+sim took 66 s
+completed 1, time 71.3 s, 15.88 Wh, s_end 36.00 m, limp 1, stop 0, t_detect 25.169
+  phase 2 at 21.60 s
+  phase 3 at 24.60 s
+  phase 4 at 71.29 s
+  L: f_speed set at 25.1690 s | w_ref 15.0  w_true 15.0  w_est -105.0  ia 3.96  ia_hat 4.53  psi_ref 0.572  Te_ref 40.07
+      around it: max|ia - ia_hat| 11.41 A, max|w - w_est| 258.5 rad/s, psi_ref 0.386..0.572
+  L: f_cur set at 25.1745 s | w_ref 15.2  w_true 20.6  w_est -234.2  ia 36.54  ia_hat 31.02  psi_ref 0.571  Te_ref 40.07
+      around it: max|ia - ia_hat| 11.16 A, max|w - w_est| 307.6 rad/s, psi_ref 0.571..0.573
+  L: mean Pin 696 W, max |ia| 40.8 A, max |w| 138.0 rad/s, max|w - w_est| 849.0 rad/s
+  R: mean Pin 115 W, max |ia| 30.2 A, max |w| 163.8 rad/s, max|w - w_est| 857.9 rad/s
+  6 s from reaching B: right w_true -0.4..75.7, w_est -857.9..161.3, w_used -0.4..75.7, |v| max 0.452
+
+15:32:27  ==== IFOC  flux 1  fault 1 ====
+sim took 37 s
+completed 0, time 80.0 s, 17.92 Wh, s_end 18.56 m, limp 1, stop 0, t_detect 20.000
+  phase 2 at 21.62 s
+  phase 3 at 24.62 s
+  phase 4 never reached
+  L: mean Pin 181 W, max |ia| 11.6 A, max |w| 138.0 rad/s, max|w - w_est| 532.3 rad/s
+  R: f_speed set at 20.0020 s | w_ref 99.8  w_true 99.8  w_est 99.8  ia -5.20  ia_hat -4.03  psi_ref 0.950  Te_ref 0.43
+      around it: max|ia - ia_hat| 1.67 A, max|w - w_est| 0.1 rad/s, psi_ref 0.950..0.950
+  R: f_cur set at 22.3340 s | w_ref 0.0  w_true -2.4  w_est 54.6  ia -6.53  ia_hat 13.24  psi_ref 0.950  Te_ref -40.07
+      around it: max|ia - ia_hat| 20.56 A, max|w - w_est| 57.1 rad/s, psi_ref 0.950..0.950
+  R: mean Pin 628 W, max |ia| 65.0 A, max |w| 163.8 rad/s, max|w - w_est| 231.7 rad/s
+  6 s from reaching B: right w_true -10.7..72.1, w_est -149.5..224.2, w_used -149.5..224.2, |v| max 0.320
+
+15:33:04  ==== DTC  flux 3  fault 2 ====
+sim took 68 s
+completed 0, time 80.0 s, 1196.02 Wh, s_end 18.99 m, limp 1, stop 0, t_detect 20.010
+  phase 2 at 21.62 s
+  phase 3 at 24.62 s
+  phase 4 never reached
+  L: f_speed set at 25.1915 s | w_ref 15.0  w_true 15.0  w_est -48.7  ia 7.86  ia_hat 7.71  psi_ref 0.572  Te_ref 40.07
+      around it: max|ia - ia_hat| 12.03 A, max|w - w_est| 162.4 rad/s, psi_ref 0.386..0.572
+  L: f_cur set at 25.1970 s | w_ref 15.2  w_true 20.6  w_est -284.2  ia 19.31  ia_hat 43.17  psi_ref 0.571  Te_ref 40.07
+      around it: max|ia - ia_hat| 24.13 A, max|w - w_est| 340.6 rad/s, psi_ref 0.571..0.573
+  L: mean Pin 53792 W, max |ia| 177.1 A, max |w| 138.0 rad/s, max|w - w_est| 2133.8 rad/s
+  R: f_cur set at 20.0105 s | w_ref 99.6  w_true 99.6  w_est 91.5  ia 2.93  ia_hat 2.14  psi_ref 0.342  Te_ref 0.76
+      around it: max|ia - ia_hat| 0.88 A, max|w - w_est| 159.5 rad/s, psi_ref 0.342..0.346
+  R: mean Pin 95 W, max |ia| 24.9 A, max |w| 163.8 rad/s, max|w - w_est| 864.5 rad/s
+  6 s from reaching B: right w_true -0.4..72.3, w_est -864.5..120.8, w_used -0.4..72.3, |v| max 0.412
+
+Done.

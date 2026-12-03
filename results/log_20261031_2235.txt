@@ -1,0 +1,39 @@
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      17-Oct-2026 23:41:56
+  DONE     3  Ziegler-Nichols           17-Oct-2026 23:41:56
+  DONE     4  GA/PSO tuning             17-Oct-2026 23:41:56
+  DONE     5  ZN/GA/PSO comparison      17-Oct-2026 23:44:41
+  DONE     6a flux sweep IFOC           17-Oct-2026 23:41:56
+  DONE     6b flux sweep DTC            17-Oct-2026 23:41:56
+  DONE     6c efficiency compare IFOC   17-Oct-2026 23:46:12
+  DONE     6d efficiency compare DTC    17-Oct-2026 23:46:25
+  DONE     7  fault study               17-Oct-2026 23:46:36
+  DONE     8  fault dataset             17-Oct-2026 23:41:57
+  DONE     9  AGV missions              17-Oct-2026 23:41:56
+-----------------------------
+
+[2] skipped (dtc_bands.mat exists)
+[3] skipped (zn_params.mat exists)
+[4] skipped (tuning_runs.mat exists)
+[5] skipped (comparison_rq1_rq2.mat exists)
+[7] skipped (fault_study.csv exists)
+[8] skipped (fault_windows.mat exists)
+[9] skipped (agv_results.mat exists)
+
+ALL SECTIONS FINISHED
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      17-Oct-2026 23:41:56
+  DONE     3  Ziegler-Nichols           17-Oct-2026 23:41:56
+  DONE     4  GA/PSO tuning             17-Oct-2026 23:41:56
+  DONE     5  ZN/GA/PSO comparison      17-Oct-2026 23:44:41
+  DONE     6a flux sweep IFOC           17-Oct-2026 23:41:56
+  DONE     6b flux sweep DTC            17-Oct-2026 23:41:56
+  DONE     6c efficiency compare IFOC   17-Oct-2026 23:46:12
+  DONE     6d efficiency compare DTC    17-Oct-2026 23:46:25
+  DONE     7  fault study               17-Oct-2026 23:46:36
+  DONE     8  fault dataset             17-Oct-2026 23:41:57
+  DONE     9  AGV missions              17-Oct-2026 23:41:56
+-----------------------------
+

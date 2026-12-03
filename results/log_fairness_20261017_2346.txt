@@ -1,0 +1,132 @@
+
+================ CHECK 1: tuning with 10x wider upper bounds ================
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              20         0.04879           3.904        0
+    1              40         0.02659           4.485        0
+    2              60         0.02503           2.908        0
+    3              80         0.02432          0.8053        0
+    4             100         0.02432           0.289        1
+    5             120         0.02432           1.347        2
+    6             140         0.02428          0.7273        0
+    7             160         0.02428          0.6062        1
+    8             180          0.0241          0.5835        0
+    9             200          0.0241           1.858        1
+   10             220          0.0241           1.269        2
+   11             240          0.0241           1.055        3
+   12             260          0.0241           1.152        4
+   13             280          0.0241           1.315        5
+   14             300          0.0241          0.1903        6
+   15             320         0.02408          0.1592        0
+   16             340         0.02407         0.02864        0
+   17             360         0.02407         0.03347        0
+   18             380         0.02398         0.02611        0
+   19             400         0.02396          0.0243        0
+   20             420         0.02395         0.02886        0
+   21             440         0.02395         0.04488        0
+   22             460         0.02395         0.04302        0
+   23             480         0.02394         0.04777        0
+   24             500         0.02394          0.1216        1
+   25             520         0.02394         0.07901        0
+   26             540         0.02394         0.04468        1
+   27             560         0.02394         0.05684        2
+   28             580         0.02394         0.06336        3
+   29             600         0.02393          0.1234        0
+   30             620         0.02393          0.6584        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+IFOC  variables: Kp_w, Ki_w, Kp_i, Ki_i
+   original bounds (log10): lb [-1.5 -1 0 2]  ub [1 3 2.3 4.7]
+   wider    bounds (log10): lb [-1.5 -1 0 2]  ub [2 4 3.3 5.7]
+   original best : J = 0.03657  gains = [9.507 1000 17.49 5.012e+04]
+   wider bounds  : J = 0.02393  gains = [33.17 9993 55.28 1.771e+05]   (80 s)
+   J improvement : 34.55 %
+   still on the (new) upper bound: [false true false false]
+   speed-loop bandwidth ~Kp_w/J: 115 Hz (original) -> 403 Hz (wider);  current loop ~500 Hz
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              20          0.0394           3.513        0
+    1              40         0.02731           2.369        0
+    2              60         0.02731          0.6965        1
+    3              80         0.02703           0.038        0
+    4             100          0.0268         0.02768        0
+    5             120         0.02676         0.02742        0
+    6             140         0.02676         0.02909        1
+    7             160         0.02676          0.0314        2
+    8             180         0.02676          0.0294        3
+    9             200         0.02676         0.02783        4
+   10             220         0.02676         0.02976        5
+   11             240         0.02676         0.03495        6
+   12             260         0.02675         0.02815        0
+   13             280         0.02675         0.02871        1
+   14             300         0.02675         0.02724        2
+   15             320         0.02675         0.02685        3
+   16             340         0.02674         0.02691        0
+   17             360         0.02669         0.02685        0
+   18             380         0.02669         0.02683        1
+   19             400         0.02669         0.02686        2
+   20             420         0.02668         0.02683        0
+   21             440         0.02668         0.02679        1
+   22             460         0.02668          0.0268        2
+   23             480         0.02668         0.02681        3
+   24             500         0.02668          0.0268        4
+   25             520         0.02668         0.02679        0
+   26             540         0.02668         0.02678        1
+   27             560         0.02666         0.02677        0
+   28             580         0.02666         0.02678        1
+   29             600         0.02666         0.02677        2
+   30             620         0.02666         0.02678        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+DTC  variables: Kp_w, Ki_w
+   original bounds (log10): lb [-1.5 -1]  ub [1 3]
+   wider    bounds (log10): lb [-1.5 -1]  ub [2 4]
+   original best : J = 0.03945  gains = [9.837 996.1]
+   wider bounds  : J = 0.02666  gains = [38.99 1e+04]   (100 s)
+   J improvement : 32.41 %
+   still on the (new) upper bound: [false true]
+   speed-loop bandwidth ~Kp_w/J: 120 Hz (original) -> 474 Hz (wider);  current loop ~500 Hz
+
+================ CHECK 2: DTC bands re-calibrated to 5 kHz on each test cycle ================
+   step_rated: band scale 0.548 -> fsw 3485 Hz
+   step_rated: band scale 0.234 -> fsw 4807 Hz
+   step_rated: band scale 0.153 -> fsw 5265 Hz
+   step_rated: band scale 0.189 -> fsw 4999 Hz
+   step_rated: band scale 0.170 -> fsw 5153 Hz
+   step_rated: band scale 0.179 -> fsw 5144 Hz
+   step_rated: band scale 0.184 -> fsw 5112 Hz
+   step_rated: band scale 0.187 -> fsw 5111 Hz
+   load_step: band scale 0.548 -> fsw 3090 Hz
+   load_step: band scale 0.234 -> fsw 4281 Hz
+   load_step: band scale 0.153 -> fsw 4674 Hz
+   load_step: band scale 0.124 -> fsw 4941 Hz
+   load_step: band scale 0.111 -> fsw 4999 Hz
+   load_step: band scale 0.105 -> fsw 5033 Hz
+   load_step: band scale 0.108 -> fsw 4849 Hz
+   load_step: band scale 0.107 -> fsw 4978 Hz
+   reversal: band scale 0.548 -> fsw 9109 Hz
+   reversal: band scale 1.282 -> fsw 3856 Hz
+   reversal: band scale 0.838 -> fsw 6563 Hz
+   reversal: band scale 1.036 -> fsw 5343 Hz
+   reversal: band scale 1.153 -> fsw 4504 Hz
+   reversal: band scale 1.093 -> fsw 4887 Hz
+   reversal: band scale 1.064 -> fsw 5072 Hz
+   reversal: band scale 1.079 -> fsw 4987 Hz
+        <strong>cycle</strong>                   <strong>drive</strong>              <strong>band_scale</strong>    <strong>fsw_Hz</strong>    <strong>Te_ripple_pp</strong>    <strong>Te_ripple_rms</strong>     <strong>thd50</strong>      <strong>thd_total</strong>    <strong>overshoot</strong>       <strong>itae</strong>       <strong>load_dip_rpm</strong>     <strong>P_sw</strong>     <strong>eta_drive</strong>
+    <strong>______________</strong>    <strong>_________________________</strong>    <strong>__________</strong>    <strong>______</strong>    <strong>____________</strong>    <strong>_____________</strong>    <strong>________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>____________</strong>    <strong>______</strong>    <strong>_________</strong>
+
+    {'step_rated'}    {'IFOC'                 }           1        5000       6.6034          1.4963        0.072393     4.8753      0.0009173        0.1382          NaN       17.086     0.83882 
+    {'step_rated'}    {'DTC (section-2 bands)'}           1      3097.1       14.574          2.2027          4.0131     8.3673       0.012991        0.1457          NaN       11.503     0.83967 
+    {'step_rated'}    {'DTC (matched 5 kHz)'  }     0.18922      4998.5       19.916           4.228          2.2146      7.062       0.039696       0.14944          NaN       18.779     0.83657 
+    {'load_step' }    {'IFOC'                 }           1        5000       6.3407          1.3156        0.025941     3.3654            NaN    0.00024747       19.106         25.9     0.85077 
+    {'load_step' }    {'DTC (section-2 bands)'}           1      2587.2       14.441           2.391           2.671     5.1945            NaN     0.0010064       16.189       15.033     0.85231 
+    {'load_step' }    {'DTC (matched 5 kHz)'  }     0.11121      4999.4       21.054           4.391          1.6314     4.5865            NaN     0.0021091        15.94       24.191     0.85053 
+    {'reversal'  }    {'IFOC'                 }           1        5000        8.418          2.3215        0.023828     4.6979       0.040973      0.068799          NaN         12.9     0.55585 
+    {'reversal'  }    {'DTC (section-2 bands)'}           1      5661.8       14.402           2.689          3.0435     11.018       0.013618      0.070465          NaN       12.203     0.54271 
+    {'reversal'  }    {'DTC (matched 5 kHz)'  }      1.0785      4986.9        14.07          2.8088          3.1709     11.644       0.011061      0.070462          NaN       10.701       0.547 
+
+
+Done. CHECK 1 and CHECK 2 results are printed above
+(also saved in results\table_fsw_matched.csv and the log file results\log_fairness_*.txt).

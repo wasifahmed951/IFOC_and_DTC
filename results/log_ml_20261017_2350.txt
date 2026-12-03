@@ -1,0 +1,88 @@
+Tuned gains  IFOC: Kp 9.51 Ki 1000 | DTC: Kp 9.84 Ki 996.1
+
+[A] IFOC efficiency: 27 runs
+run_batch: 27 of 27 runs done
+Wrote efficiency_ml_IFOC.csv
+
+[A] DTC efficiency: 27 runs
+run_batch: 27 of 27 runs done
+Wrote efficiency_ml_DTC.csv
+[B] IFOC rated load step ...
+[B] IFOC analytic LUT load step ...
+[B] IFOC ML load step ...
+[B] DTC rated load step ...
+[B] DTC analytic LUT load step ...
+[B] DTC ML load step ...
+Wrote dynamic_ml.csv
+[C] skipped (agv_ml_results.mat exists)
+
+==================== A. STEADY-STATE INPUT-POWER SAVING vs RATED FLUX (%) ====================
+IFOC (ML = KAN)
+   speed  load   |  analytic LUT    ML    | psi_ref LUT / ML (Wb)
+    30 %   10 %  |    28.90       28.45   |   0.452 / 0.510
+    30 %   25 %  |     7.45        7.45   |   0.698 / 0.698
+    30 %   50 %  |     0.40        0.40   |   0.895 / 0.897
+    60 %   10 %  |    22.75       22.40   |   0.444 / 0.488
+    60 %   25 %  |     6.07        6.06   |   0.666 / 0.667
+    60 %   50 %  |     0.52        0.52   |   0.867 / 0.865
+    90 %   10 %  |    20.37       20.10   |   0.436 / 0.469
+    90 %   25 %  |     5.84        5.84   |   0.636 / 0.637
+    90 %   50 %  |     0.70        0.70   |   0.838 / 0.839
+   mean saving: analytic LUT 10.33 %, ML 10.21 %
+DTC (ML = MLP)
+   speed  load   |  analytic LUT    ML    | psi_ref LUT / ML (Wb)
+    30 %   10 %  |    29.26       29.52   |   0.480 / 0.471
+    30 %   25 %  |     7.27        7.19   |   0.739 / 0.733
+    30 %   50 %  |     0.30        0.26   |   0.935 / 0.939
+    60 %   10 %  |    23.42       23.38   |   0.481 / 0.484
+    60 %   25 %  |     6.13        6.31   |   0.702 / 0.687
+    60 %   50 %  |     0.50        0.55   |   0.909 / 0.908
+    90 %   10 %  |    19.77       19.82   |   0.479 / 0.467
+    90 %   25 %  |     5.59        5.61   |   0.675 / 0.687
+    90 %   50 %  |     0.70        0.66   |   0.884 / 0.888
+   mean saving: analytic LUT 10.33 %, ML 10.37 %
+
+==================== B. LOAD STEP (dynamic cost) ====================
+     <strong>drive</strong>            <strong>flux</strong>          <strong>rise_time</strong>    <strong>overshoot</strong>    <strong>settling_time</strong>       <strong>itae</strong>       <strong>load_dip_rpm</strong>    <strong>load_recovery</strong>    <strong>Te_ripple_pp</strong>    <strong>Te_ripple_rms</strong>
+    <strong>________</strong>    <strong>________________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>_____________</strong>    <strong>__________</strong>    <strong>____________</strong>    <strong>_____________</strong>    <strong>____________</strong>    <strong>_____________</strong>
+
+    {'IFOC'}    {'rated'       }       NaN          NaN            NaN         0.00024747       19.106           0.0053          6.3407          1.3156    
+    {'IFOC'}    {'analytic LUT'}       NaN          NaN            NaN         0.00026246       16.221           0.0051          6.3416          1.3159    
+    {'IFOC'}    {'ML'          }       NaN          NaN            NaN         0.00026255       16.219           0.0051          6.3403          1.3166    
+    {'DTC' }    {'rated'       }       NaN          NaN            NaN          0.0010064       16.189          0.00515          14.441           2.391    
+    {'DTC' }    {'analytic LUT'}       NaN          NaN            NaN          0.0010561       15.811         0.005275          17.049          2.4486    
+    {'DTC' }    {'ML'          }       NaN          NaN            NaN         0.00096453       15.861          0.00525          17.754          2.2386    
+
+
+==================== C. AGV MISSIONS (all flux strategies) ====================
+     <strong>drive</strong>            <strong>flux</strong>                <strong>fault</strong>           <strong>completed</strong>    <strong>time_s</strong>     <strong>E_Wh</strong>     <strong>e_max_cm</strong>    <strong>limp</strong>    <strong>stopped</strong>    <strong>stop_dist_m</strong>
+    <strong>________</strong>    <strong>________________</strong>    <strong>__________________</strong>    <strong>_________</strong>    <strong>______</strong>    <strong>______</strong>    <strong>________</strong>    <strong>____</strong>    <strong>_______</strong>    <strong>___________</strong>
+
+    {'DTC' }    {'ML'          }    {'current sensor'}        1        69.822     4.472     15.549      1         0             NaN  
+    {'DTC' }    {'analytic LUT'}    {'current sensor'}        1        69.822    4.4321     15.549      1         0             NaN  
+    {'DTC' }    {'rated'       }    {'current sensor'}        1        69.822    8.3806     15.548      1         0             NaN  
+    {'DTC' }    {'ML'          }    {'healthy'       }        1        45.749    4.6387     15.549      0         0             NaN  
+    {'DTC' }    {'analytic LUT'}    {'healthy'       }        1         45.75    4.6235     15.549      0         0             NaN  
+    {'DTC' }    {'rated'       }    {'healthy'       }        1        45.748    7.5399     15.548      0         0             NaN  
+    {'DTC' }    {'ML'          }    {'open phase'    }        0            80    3.3394     15.549      1         1          0.5932  
+    {'DTC' }    {'analytic LUT'}    {'open phase'    }        0            80    3.3718     15.549      1         1         0.66824  
+    {'DTC' }    {'rated'       }    {'open phase'    }        0            80    5.5052     15.548      1         1         0.58162  
+    {'DTC' }    {'ML'          }    {'speed sensor'  }        1        69.704    5.6289     15.549      1         0             NaN  
+    {'DTC' }    {'analytic LUT'}    {'speed sensor'  }        1        69.753    5.7433      15.55      1         0             NaN  
+    {'DTC' }    {'rated'       }    {'speed sensor'  }        1        69.221    8.5113     15.548      1         0             NaN  
+    {'IFOC'}    {'ML'          }    {'current sensor'}        1        69.822    4.8084     15.555      1         0             NaN  
+    {'IFOC'}    {'analytic LUT'}    {'current sensor'}        1        69.822    4.4299     15.561      1         0             NaN  
+    {'IFOC'}    {'rated'       }    {'current sensor'}        1        69.822    8.6603     15.549      1         0             NaN  
+    {'IFOC'}    {'ML'          }    {'healthy'       }        1         45.75    4.7245     15.555      0         0             NaN  
+    {'IFOC'}    {'analytic LUT'}    {'healthy'       }        1         45.75    4.5771     15.561      0         0             NaN  
+    {'IFOC'}    {'rated'       }    {'healthy'       }        1         45.75    7.6205     15.549      0         0             NaN  
+    {'IFOC'}    {'ML'          }    {'open phase'    }        1        69.822    4.9712     15.555      1         0             NaN  
+    {'IFOC'}    {'analytic LUT'}    {'open phase'    }        1        69.822    4.6104     15.561      1         0             NaN  
+    {'IFOC'}    {'rated'       }    {'open phase'    }        1        69.824    9.3667     15.549      1         0             NaN  
+    {'IFOC'}    {'ML'          }    {'speed sensor'  }        1        69.936     4.798     16.605      1         0             NaN  
+    {'IFOC'}    {'analytic LUT'}    {'speed sensor'  }        1        69.956     4.557     16.612      1         0             NaN  
+    {'IFOC'}    {'rated'       }    {'speed sensor'  }        1        69.866    8.4376     16.063      1         0             NaN  
+
+
+SECTION 10 FINISHED. The tables above are saved in results\:
+efficiency_ml_IFOC.csv, efficiency_ml_DTC.csv, dynamic_ml.csv, agv_all_flux.csv.

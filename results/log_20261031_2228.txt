@@ -1,0 +1,21 @@
+
+---- main_run_all status ----
+  not yet  2  DTC band calibration
+  not yet  3  Ziegler-Nichols
+  not yet  4  GA/PSO tuning
+  not yet  5  ZN/GA/PSO comparison
+  not yet  6a flux sweep IFOC
+  not yet  6b flux sweep DTC
+  not yet  6c efficiency compare IFOC
+  not yet  6d efficiency compare DTC
+  not yet  7  fault study
+  not yet  8  fault dataset
+  not yet  9  AGV missions
+-----------------------------
+
+{Unrecognized function or variable 'build_drive_model'.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('main_run_all', 'C:\Users\ironman\Downloads\EDS_multi_motor_update\Electrical Drive\main_run_all.m', 26)" style="font-weight:bold">main_run_all</a> (<a href="matlab: opentoline('C:\Users\ironman\Downloads\EDS_multi_motor_update\Electrical Drive\main_run_all.m',26,0)">line 26</a>)
+if ~exist(fullfile(root, 'simulink', 'IM_DRIVE.slx'), 'file'), build_drive_model('IM_DRIVE'); end
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

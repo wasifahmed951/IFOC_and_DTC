@@ -1,0 +1,76 @@
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      16-Oct-2026 10:09:05
+  DONE     3  Ziegler-Nichols           16-Oct-2026 10:09:08
+  DONE     4  GA/PSO tuning             16-Oct-2026 12:17:32
+  DONE     5  ZN/GA/PSO comparison      16-Oct-2026 12:17:45
+  DONE     6a flux sweep IFOC           16-Oct-2026 12:23:43
+  DONE     6b flux sweep DTC            16-Oct-2026 12:35:37
+  DONE     6c efficiency compare IFOC   16-Oct-2026 12:35:46
+  DONE     6d efficiency compare DTC    16-Oct-2026 12:36:00
+  not yet  7  fault study
+  DONE     8  fault dataset             16-Oct-2026 13:48:52
+  not yet  9  AGV missions
+-----------------------------
+
+[2] skipped (dtc_bands.mat exists)
+[3] skipped (zn_params.mat exists)
+[4] skipped (tuning_runs.mat exists)
+[5] skipped (comparison_rq1_rq2.mat exists)
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Preserving jobs with IDs: 1 because they contain crash dump files.
+You can use 'delete(myCluster.Jobs)' to remove all jobs created with profile Processes. To create 'myCluster' use 'myCluster = parcluster('Processes')'.
+Connected to parallel pool with 4 workers.
+Analyzing and transferring files to the workers ...done.
+run_batch: 14 of 14 runs done
+Wrote C:\Users\USER\Desktop\Electrical Drive5\Electrical Drive\results\fault_study.csv
+[8] skipped (fault_windows.mat exists)
+15:47:27  starting IFOC flux 1 fault 0 ...
+IFOC flux 1 fault 0: done 1, 7.62 Wh, e_max 15.5 cm
+15:47:46  starting IFOC flux 1 fault 1 ...
+IFOC flux 1 fault 1: done 1, 8.44 Wh, e_max 16.1 cm
+15:48:13  starting IFOC flux 1 fault 2 ...
+IFOC flux 1 fault 2: done 1, 8.66 Wh, e_max 15.5 cm
+15:48:40  starting IFOC flux 1 fault 3 ...
+IFOC flux 1 fault 3: done 1, 9.37 Wh, e_max 15.5 cm
+15:49:06  starting IFOC flux 3 fault 0 ...
+IFOC flux 3 fault 0: done 1, 4.58 Wh, e_max 15.6 cm
+15:49:25  starting IFOC flux 3 fault 1 ...
+IFOC flux 3 fault 1: done 1, 4.56 Wh, e_max 16.6 cm
+15:49:52  starting IFOC flux 3 fault 2 ...
+IFOC flux 3 fault 2: done 1, 4.43 Wh, e_max 15.6 cm
+15:50:20  starting IFOC flux 3 fault 3 ...
+IFOC flux 3 fault 3: done 1, 4.61 Wh, e_max 15.6 cm
+15:50:47  starting DTC flux 1 fault 0 ...
+DTC flux 1 fault 0: done 1, 7.54 Wh, e_max 15.5 cm
+15:51:24  starting DTC flux 1 fault 1 ...
+DTC flux 1 fault 1: done 1, 8.51 Wh, e_max 15.5 cm
+15:52:19  starting DTC flux 1 fault 2 ...
+DTC flux 1 fault 2: done 1, 8.38 Wh, e_max 15.5 cm
+15:53:14  starting DTC flux 1 fault 3 ...
+DTC flux 1 fault 3: done 0, 5.51 Wh, e_max 15.5 cm
+15:54:18  starting DTC flux 3 fault 0 ...
+DTC flux 3 fault 0: done 1, 4.62 Wh, e_max 15.5 cm
+15:54:54  starting DTC flux 3 fault 1 ...
+DTC flux 3 fault 1: done 1, 5.74 Wh, e_max 15.6 cm
+15:55:51  starting DTC flux 3 fault 2 ...
+DTC flux 3 fault 2: done 1, 4.43 Wh, e_max 15.5 cm
+15:56:47  starting DTC flux 3 fault 3 ...
+DTC flux 3 fault 3: done 0, 3.37 Wh, e_max 15.5 cm
+
+ALL SECTIONS FINISHED
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      16-Oct-2026 10:09:05
+  DONE     3  Ziegler-Nichols           16-Oct-2026 10:09:08
+  DONE     4  GA/PSO tuning             16-Oct-2026 12:17:32
+  DONE     5  ZN/GA/PSO comparison      16-Oct-2026 12:17:45
+  DONE     6a flux sweep IFOC           16-Oct-2026 12:23:43
+  DONE     6b flux sweep DTC            16-Oct-2026 12:35:37
+  DONE     6c efficiency compare IFOC   16-Oct-2026 12:35:46
+  DONE     6d efficiency compare DTC    16-Oct-2026 12:36:00
+  DONE     7  fault study               16-Oct-2026 15:47:27
+  DONE     8  fault dataset             16-Oct-2026 13:48:52
+  DONE     9  AGV missions              16-Oct-2026 15:57:50
+-----------------------------
+

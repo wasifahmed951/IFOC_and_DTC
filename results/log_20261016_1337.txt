@@ -1,0 +1,22 @@
+
+---- main_run_all status ----
+  DONE     2  DTC band calibration      16-Oct-2026 10:09:05
+  DONE     3  Ziegler-Nichols           16-Oct-2026 10:09:08
+  DONE     4  GA/PSO tuning             16-Oct-2026 12:17:32
+  DONE     5  ZN/GA/PSO comparison      16-Oct-2026 12:17:45
+  DONE     6a flux sweep IFOC           16-Oct-2026 12:23:43
+  DONE     6b flux sweep DTC            16-Oct-2026 12:35:37
+  DONE     6c efficiency compare IFOC   16-Oct-2026 12:35:46
+  DONE     6d efficiency compare DTC    16-Oct-2026 12:36:00
+  DONE     7  fault study               16-Oct-2026 12:36:12
+  DONE     8  fault dataset             16-Oct-2026 12:39:50
+  not yet  9  AGV missions
+-----------------------------
+
+[2] skipped (dtc_bands.mat exists)
+[3] skipped (zn_params.mat exists)
+[4] skipped (tuning_runs.mat exists)
+[5] skipped (comparison_rq1_rq2.mat exists)
+[7] skipped (fault_study.csv exists)
+[8] skipped (fault_windows.mat exists)
+13:37:18  starting DTC flux 3 fault 2 ...
